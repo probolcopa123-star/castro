@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar escolar</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #394654;
+        }
+
+        header {
+            padding: 20px 25px;
+            background: #173b63;
+            color: white;
+            border-left: 6px solid #d96c2f;
+        }
+
+        header h1 { margin: 0; }
+
+        main { padding: 22px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .comida {
+            background: white;
+            padding: 18px;
+            border-radius: 8px;
+            border-top: 4px solid #2d7a55;
+        }
+
+        .comida h2 {
+            margin-top: 0;
+            color: #173b63;
+        }
+
+        .comida p { line-height: 1.5; }
+
+        @media (max-width: 750px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Bar escolar</h1>
+    </header>
+
+    <main>
+        <section class="grid">
+            <article class="comida">
+                <h2>Desayunos</h2>
+                <p>Opciones sencillas como pan, fruta, jugos y otras comidas para iniciar el día.</p>
+            </article>
+
+            <article class="comida">
+                <h2>Almuerzos</h2>
+                <p>Platos preparados para los estudiantes durante la jornada escolar.</p>
+            </article>
+
+            <article class="comida">
+                <h2>Snacks</h2>
+                <p>Opciones rápidas como sándwiches, frutas, yogur y otros alimentos.</p>
+            </article>
+
+            <article class="comida">
+                <h2>Bebidas</h2>
+                <p>Agua, jugos y otras bebidas disponibles en el bar escolar.</p>
+            </article>
+
+            <article class="comida">
+                <h2>Precios</h2>
+                <p>Aquí se puede colocar una lista actualizada de precios y productos.</p>
+            </article>
+
+            <article class="comida">
+                <h2>Alimentación</h2>
+                <p>Se pueden destacar opciones variadas y recomendaciones para una alimentación adecuada.</p>
+            </article>
+        </section>
+
+        <img src="menu_bar.jpeg">
+    </main>
+</body>
+</html>

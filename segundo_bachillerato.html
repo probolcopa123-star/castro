@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #333f4d;
+        }
+
+        .bienvenida {
+            margin: 20px;
+            padding: 28px;
+            background: #173b63;
+            color: #fff;
+            border-radius: 12px;
+            border-left: 7px solid #d96c2f;
+        }
+
+        .bienvenida h1 {
+            margin: 0 0 8px;
+            font-size: 30px;
+        }
+
+        .bienvenida p {
+            margin: 0;
+            max-width: 760px;
+            line-height: 1.6;
+        }
+
+        main {
+            padding: 0 20px 25px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 18px;
+            border-radius: 9px;
+            border-top: 4px solid #2d7a55;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h2 {
+            margin: 0 0 8px;
+            color: #173b63;
+            font-size: 19px;
+        }
+
+        .card p {
+            margin: 0;
+            line-height: 1.55;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 9px 13px;
+            background: #173b63;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .boton:hover {
+            background: #d96c2f;
+        }
+
+        .nota {
+            margin-top: 15px;
+            padding: 13px;
+            background: #fff3df;
+            border-left: 4px solid #d96c2f;
+            border-radius: 5px;
+            line-height: 1.5;
+        }
+
+
+        /* DISEÑO RESPONSIVO */
+
+        @media (max-width: 850px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="bienvenida">
+
+        <h1>Bienvenidos</h1>
+
+        <p>
+            Este espacio presenta información de la Unidad Educativa
+            Fiscal Provincia de Bolívar. Aquí la comunidad educativa
+            puede consultar información institucional, académica,
+            noticias, actividades y eventos.
+        </p>
+
+    </section>
+
+    <main>
+
+        <section class="grid">
+
+            <article class="card">
+
+                <h2>Información general</h2>
+
+                <p>
+                    Conoce la institución, su comunidad y sus datos principales.
+                </p>
+
+                <a
+                    class="boton"
+                    href="general.html"
+                    target="contenido"
+                >
+                    Ver información
+                </a>
+
+            </article>
+
+            <article class="card">
+
+                <h2>Académica</h2>
+
+                <p>
+                    Consulta materias, proyectos, recursos,
+                    deportes y actividades estudiantiles.
+                </p>
+
+                <a
+                    class="boton"
+                    href="academica.html"
+                    target="contenido"
+                >
+                    Ver sección
+                </a>
+
+            </article>
+
+            <article class="card">
+
+                <h2>Noticias y novedades</h2>
+
+                <p>
+                    Espacio para comunicados, logros y novedades
+                    de la comunidad educativa.
+                </p>
+
+                <a
+                    class="boton"
+                    href="noticias.html"
+                    target="contenido"
+                >
+                    Ver noticias
+                </a>
+
+            </article>
+
+            <article class="card">
+
+                <h2>Eventos y cronograma</h2>
+
+                <p>
+                    Consulta actividades, fechas cívicas y eventos importantes.
+                </p>
+
+                <a
+                    class="boton"
+                    href="eventos.html"
+                    target="contenido"
+                >
+                    Ver eventos
+                </a>
+
+            </article>
+
+
+            <article class="card">
+                <h2>Cartas navideñas</h2>
+                <p>Conoce las cartas y los mensajes de agradecimiento preparados por los estudiantes.</p>
+                <a class="boton" href="cartas.html" target="contenido">Ver cartas</a>
+            </article>
+
+            <article class="card">
+                <h2>Videos</h2>
+                <p>Revisa videos de experiencias, proyectos y actividades de nuestra institución.</p>
+                <a class="boton" href="videos.html" target="contenido">Ver videos</a>
+            </article>
+
+            <article class="card">
+
+                <h2>Recursos digitales</h2>
+
+                <p>
+                    Acceso a videos, videoconferencias y otros
+                    recursos de apoyo.
+                </p>
+
+                <a
+                    class="boton"
+                    href="videoconferencia.html"
+                    target="contenido"
+                >
+                    Ver recursos
+                </a>
+
+            </article>
+
+        </section>
+
+        <div class="nota">
+
+            <strong>Según la tabulación:</strong>
+            se priorizan actividades y eventos, noticias, cronograma
+            y recursos multimedia; por eso estos accesos quedan
+            visibles desde el inicio.
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

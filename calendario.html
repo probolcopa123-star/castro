@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cronograma</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #394654;
+        }
+
+        header {
+            padding: 20px 25px;
+            background: #173b63;
+            color: #fff;
+            border-left: 6px solid #d96c2f;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin: 6px 0 0;
+        }
+
+        main {
+            padding: 22px;
+        }
+
+        .fila {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: #fff;
+            padding: 16px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border-left: 4px solid #2d7a55;
+        }
+        .imagen-fecha {
+            width: 120px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-left: 10px;
+        }
+
+        .fecha {
+            min-width: 95px;
+            padding: 10px;
+            text-align: center;
+            background: #fff0e5;
+            color: #d96c2f;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        .fila h2 {
+            margin: 0 0 5px;
+            color: #173b63;
+            font-size: 18px;
+        }
+
+        .fila p {
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .nota {
+            padding: 12px;
+            background: #eef4f8;
+            border-left: 4px solid #173b63;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 600px) {
+            .fila {
+                display: block;
+            }
+
+            .fecha {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Cronograma escolar</h1>
+        <p>Fechas cívicas y actividades de referencia.</p>
+    </header>
+
+    <main>
+
+        <div class="nota">
+            <strong>Referencia:</strong>
+            estas efemérides corresponden a fechas cívicas ecuatorianas.
+            Las fechas de feriados trasladados y actividades internas deben
+            confirmarse con el cronograma oficial vigente antes de publicarse
+            como calendario institucional.
+        </div>
+
+        <div class="fila">
+            <div class="fecha">24 MAY</div>
+
+            <div>
+                <h2>Batalla de Pichincha</h2>
+
+                <p>
+                    Conmemoración nacional. Para 2026, el cronograma
+                    Costa-Galápagos registra el feriado trasladado al
+                    lunes 25 de mayo.
+                </p>
+            </div>
+            <img src="https://uemanabi.edu.ec/wp-content/uploads/2026/05/batalla-del-pichincha-1024x537.png" alt="Batalla de Pichincha" class="imagen-fecha">
+        </div>
+
+        <div class="fila">
+            <div class="fecha">10 AGO</div>
+
+            <div>
+                <h2>Primer Grito de la Independencia</h2>
+
+                <p>
+                    Fecha cívica nacional vinculada al inicio del proceso
+                    independentista de Quito.
+                </p>
+            </div>
+            <img src="https://diariocorreo.com.ec/public/img/uploads/2025-08-10--01-06-43/e2pmvykwqaebnxejpg" alt="Primer Grito de la Independencia" class="imagen-fecha">
+        </div>
+
+        <div class="fila">
+            <div class="fecha">09 OCT</div>
+
+            <div>
+                <h2>Independencia de Guayaquil</h2>
+
+                <p>
+                    Fecha cívica local y nacional de especial relevancia
+                    para Guayaquil.
+                </p>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV3BX4KAfWbdMlt2ajKBjw_lhUHtaiyNp5palggyoj5QIxTq7PH973ZB9B&s=10" alt="Independencia de Guayaquil" class="imagen-fecha">
+        </div>
+
+        <div class="fila">
+            <div class="fecha">02 NOV</div>
+
+            <div>
+                <h2>Día de los Difuntos</h2>
+
+                <p>
+                    Fecha contemplada en el cronograma
+                    Costa-Galápagos 2026-2027.
+                </p>
+            </div>
+            <img src="https://www.elheraldo.com.ec/wp-content/uploads/2025/10/FOTO-100-7.jpg" alt="Día de los Difuntos" class="imagen-fecha">
+        </div>
+
+        <div class="fila">
+            <div class="fecha">03 NOV</div>
+
+            <div>
+                <h2>Independencia de Cuenca</h2>
+
+                <p>
+                    Fecha cívica nacional contemplada en el cronograma
+                    Costa-Galápagos 2026-2027.
+                </p>
+            </div>
+            <img src="https://imagenes.extra.ec/files/og_thumbnail/uploads/2024/10/31/67240d5533f2a.jpeg" alt="Independencia de Cuenca" class="imagen-fecha">
+        </div>
+
+        <div class="fila">
+            <div class="fecha">26 SEP</div>
+
+            <div>
+                <h2>Día de la Bandera</h2>
+
+                <p>
+                    Fecha cívica para actos y actividades sobre los
+                    símbolos patrios.
+                </p>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Hwaw_roLMUYvs-WF3SW0oJBJrVXEohs6ZxPQImdHEKBGxYnFEEQsS0Qv&s=10" alt="Día de la Bandera" class="imagen-fecha">
+        </div>
+
+    </main>
+
+</body>
+
+</html>

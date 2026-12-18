@@ -1,0 +1,329 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería de actividades</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #394654;
+}
+
+header {
+    padding: 22px 25px;
+    background: #173b63;
+    color: white;
+    border-left: 6px solid #d96c2f;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    line-height: 1.5;
+    margin: 8px 0 0;
+}
+
+main {
+    padding: 22px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 34px;
+}
+
+h2 {
+    color: #173b63;
+    margin-bottom: 6px;
+}
+
+section > p {
+    line-height: 1.5;
+}
+
+.galeria {
+    columns: 3 230px;
+    column-gap: 16px;
+}
+
+figure {
+    break-inside: avoid;
+    margin: 0 0 16px;
+    background: white;
+    padding: 8px;
+    border-radius: 9px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform .3s, filter .3s;
+}
+
+figure img:hover {
+    transform: scale(1.03);
+    filter: brightness(.85);
+}
+
+figcaption {
+    padding: 8px 3px 3px;
+    font-size: 14px;
+    color: #526170;
+}
+
+/* Ventana emergente */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,.92);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lightbox.activo {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 8px;
+    animation: aparecer .3s ease;
+}
+
+@keyframes aparecer {
+    from {
+        transform: scale(.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.cerrar {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 42px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.anterior, .siguiente {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    background: rgba(255,255,255,.15);
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.anterior {
+    left: 20px;
+}
+
+.siguiente {
+    right: 20px;
+}
+
+.anterior:hover, .siguiente:hover,
+.cerrar:hover {
+    color: #d96c2f;
+}
+
+@media(max-width:550px) {
+    main {
+        padding: 14px;
+    }
+
+    .galeria {
+        columns: 2 140px;
+    }
+
+    .lightbox {
+        padding: 12px;
+    }
+
+    .lightbox img {
+        max-width: 95%;
+    }
+
+    .anterior {
+        left: 5px;
+    }
+
+    .siguiente {
+        right: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Galería de actividades</h1>
+    <p>Un recuerdo de las acciones realizadas por nuestra comunidad educativa.</p>
+</header>
+
+<main>
+
+<section>
+<h2>Canastas donativas</h2>
+<p>Canasta donaciones</p>
+
+<div class="galeria">
+
+<figure><img src="imagenes_actividades/Canasta donaciones/30936565-2281-4f52-9d69-3ebbe3692161.jpg" alt="Canastas donativas"><figcaption>Canastas donativas</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Canasta donaciones/342493d0-e2a9-495c-bef5-51d39a2e971e.jpg" alt="Canastas donativas"><figcaption>Canastas donativas</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Canasta donaciones/5031508e-c7e3-4200-bb37-08c50b978a5f.jpg" alt="Canastas donativas"><figcaption>Canastas donativas</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Canasta donaciones/59a53b10-b6f6-461f-ad6b-a349f6bc72ef.jpg" alt="Canastas donativas"><figcaption>Canastas donativas</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Canasta donaciones/6783ec5d-5e6f-4f3c-ab6f-9d9d7570adf0.jpg" alt="Canastas donativas"><figcaption>Canastas donativas</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Canasta donaciones/cb2f22f5-b484-4861-8a41-4eb46e6053e4.jpg" alt="Canastas donativas"><figcaption>Canastas donativas</figcaption></figure>
+
+</div>
+</section>
+
+<section>
+<h2>Plantado de plantas en el colegio</h2>
+<p>Plantado de plantas</p>
+
+<div class="galeria">
+
+<figure><img src="imagenes_actividades/Plantado de plantas/12a3e170-e9a6-497b-865d-c15fab86f06e.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Plantado de plantas/2835cd2b-5b29-4f69-aff4-da9033494b1f.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Plantado de plantas/394ac836-1e6c-4843-969f-a5ec3a603012.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Plantado de plantas/4449393d-d3a4-4707-9e68-16aede2b69ad.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Plantado de plantas/76eeaa47-edff-40e5-a952-5aa3deb15987.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Plantado de plantas/ab79ef95-abec-402f-be06-1628e490709f.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Plantado de plantas/de21e9d8-14c3-4326-9198-a91f948cc6d6.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+<figure><img src="imagenes_actividades/Plantado de plantas/e09c8129-9903-451c-a3fa-60a8c6c39888.jpg" alt="Plantado de plantas en el colegio"><figcaption>Plantado de plantas en el colegio</figcaption></figure>
+
+</div>
+</section>
+
+</main>
+
+<!-- Ventana de imágenes -->
+<div class="lightbox" id="lightbox" role="dialog"
+     aria-modal="true" aria-label="Vista ampliada de fotografía">
+
+    <button class="cerrar" onclick="cerrarImagen()"
+            aria-label="Cerrar">&times;</button>
+
+    <button class="anterior" onclick="cambiarImagen(-1)"
+            aria-label="Imagen anterior">&#10094;</button>
+
+    <img id="imagenGrande" src="" alt="Fotografía ampliada">
+
+    <button class="siguiente" onclick="cambiarImagen(1)"
+            aria-label="Imagen siguiente">&#10095;</button>
+</div>
+
+<script>
+const imagenes = document.querySelectorAll('.galeria img');
+const lightbox = document.getElementById('lightbox');
+const imagenGrande = document.getElementById('imagenGrande');
+
+let indiceActual = 0;
+
+imagenes.forEach((imagen, indice) => {
+    imagen.addEventListener('click', () => {
+        indiceActual = indice;
+        mostrarImagen();
+    });
+});
+
+function mostrarImagen() {
+    imagenGrande.src = imagenes[indiceActual].src;
+    imagenGrande.alt = imagenes[indiceActual].alt;
+    lightbox.classList.add('activo');
+    document.body.style.overflow = 'hidden';
+}
+
+function cerrarImagen() {
+    lightbox.classList.remove('activo');
+    document.body.style.overflow = '';
+}
+
+function cambiarImagen(direccion) {
+    indiceActual += direccion;
+
+    if (indiceActual >= imagenes.length) {
+        indiceActual = 0;
+    }
+
+    if (indiceActual < 0) {
+        indiceActual = imagenes.length - 1;
+    }
+
+    mostrarImagen();
+}
+
+lightbox.addEventListener('click', (evento) => {
+    if (evento.target === lightbox) {
+        cerrarImagen();
+    }
+});
+
+document.addEventListener('keydown', (evento) => {
+    if (!lightbox.classList.contains('activo')) return;
+
+    if (evento.key === 'Escape') {
+        cerrarImagen();
+    }
+
+    if (evento.key === 'ArrowRight') {
+        cambiarImagen(1);
+    }
+
+    if (evento.key === 'ArrowLeft') {
+        cambiarImagen(-1);
+    }
+});
+</script>
+
+</body>
+</html>
+```
