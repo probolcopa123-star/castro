@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportes</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #394654;
+        }
+
+        header {
+            padding: 20px 25px;
+            background: #173b63;
+            color: white;
+            border-left: 6px solid #2d7a55;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        main {
+            padding: 22px;
+        }
+
+        .intro,
+        .card {
+            background: white;
+            padding: 18px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            border-top: 4px solid #d96c2f;
+        }
+
+        .intro p,
+        .card p {
+            line-height: 1.6;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .card h2 {
+            color: #173b63;
+            font-size: 19px;
+        }
+
+        @media (max-width: 750px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Deportes</h1>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p>
+                El deporte forma parte de la vida estudiantil y ayuda a desarrollar disciplina,
+                compañerismo y trabajo en equipo.
+            </p>
+        </section>
+
+        <section class="cards">
+            <article class="card">
+                <h2>Fútbol</h2>
+                <p>Información sobre entrenamientos, encuentros y actividades de fútbol.</p>
+            </article>
+
+            <article class="card">
+                <h2>Juegos escolares</h2>
+                <p>Espacio para compartir la participación de los estudiantes en competencias.</p>
+            </article>
+
+            <article class="card">
+                <h2>Vida saludable</h2>
+                <p>Consejos sencillos para mantener actividad física y buenos hábitos.</p>
+            </article>
+        </section>
+
+       <img src="https://scontent.fgye30-1.fna.fbcdn.net/v/t39.30808-6/486353100_1192676389528800_5673947179101405512_n.jpg?stp=dst-jpg_tt6&cstp=mx720x399&ctp=s720x399&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHDeTdQ4LJfmF0aIumn6mWArcpdfgqM70utyl1-CozvS-c2pVXh1-ZWZlbAgDKJCeVh1OwJoM_meOcssdLEfZBT&_nc_ohc=pmAqZJfkmz8Q7kNvwFrKqLI&_nc_oc=AdobAuVx2-3msaGQNjL1j6ih-h3_tKUflvIM4OgY26OrA-rBtpW4BGGfRRMnsWnFX0li8infRH4oPVzEfYLNVWU3&_nc_zt=23&_nc_ht=scontent.fgye30-1.fna&_nc_gid=Haolvsx-NUI9Q1MzwhrY6g&_nc_ss=782a8&oh=00_AQPBca8HGSx41Y3rm-C7cDDCV3wUjRWS6l1e-_gFHknlzA&oe=6AC3A22B">
+    </main>
+</body>
+</html>

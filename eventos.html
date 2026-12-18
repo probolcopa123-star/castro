@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eventos y recursos</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #394654;
+        }
+
+        header {
+            padding: 20px 25px;
+            background: #173b63;
+            color: #fff;
+            border-left: 6px solid #d96c2f;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 6px 0 0;
+        }
+
+        main {
+            padding: 22px;
+        }
+
+        .evento,
+        .recurso {
+            background: #fff;
+            padding: 17px;
+            margin-bottom: 13px;
+            border-radius: 8px;
+            border-left: 4px solid #2d7a55;
+        }
+
+        .evento {
+            display: grid;
+            grid-template-columns: 110px 1fr;
+            gap: 15px;
+        }
+
+        .fecha {
+            padding: 12px;
+            text-align: center;
+            background: #fff0e5;
+            color: #d96c2f;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .evento h2,
+        .recurso h2 {
+            margin: 0 0 7px;
+            color: #173b63;
+            font-size: 19px;
+        }
+
+        .evento p,
+        .recurso p {
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: #173b63;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background: #d96c2f;
+        }
+
+        @media (max-width: 600px) {
+            .evento {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Eventos y recursos</h1>
+        <p>
+            Actividades, fechas cívicas y herramientas digitales.
+        </p>
+    </header>
+
+    <main>
+
+        <article class="evento">
+            <div class="fecha">24 MAY</div>
+
+            <div>
+                <h2>Batalla de Pichincha</h2>
+
+                <p>
+                    Efeméride nacional vinculada a la independencia
+                    de la Real Audiencia de Quito.
+                </p>
+            </div>
+        </article>
+
+        <article class="evento">
+            <div class="fecha">10 AGO</div>
+
+            <div>
+                <h2>Primer Grito de Independencia</h2>
+
+                <p>
+                    Fecha cívica ecuatoriana conmemorativa del proceso
+                    independentista iniciado en Quito en 1809.
+                </p>
+            </div>
+        </article>
+
+        <article class="evento">
+            <div class="fecha">09 OCT</div>
+
+            <div>
+                <h2>Independencia de Guayaquil</h2>
+
+                <p>
+                    Fecha cívica especialmente relevante para una
+                    institución ubicada en Guayaquil.
+                </p>
+            </div>
+        </article>
+
+        <article class="evento">
+            <div class="fecha">03 NOV</div>
+
+            <div>
+                <h2>Independencia de Cuenca</h2>
+
+                <p>
+                    Efeméride nacional que puede incorporarse al
+                    calendario institucional.
+                </p>
+            </div>
+        </article>
+
+        <article class="evento">
+            <div class="fecha">26 SEP</div>
+
+            <div>
+                <h2>Día de la Bandera</h2>
+
+                <p>
+                    Fecha cívica para actividades y actos relacionados
+                    con los símbolos patrios.
+                </p>
+            </div>
+        </article>
+
+
+        <section class="recurso">
+            <h2>Cronograma completo</h2>
+
+            <p>
+                Consulta actividades escolares, reuniones, eventos
+                y fechas importantes.
+            </p>
+
+            <a
+                class="boton"
+                href="calendario.html"
+                target="contenido"
+            >
+                Abrir cronograma
+            </a>
+        </section>
+
+
+        <section class="recurso">
+            <h2>Recursos digitales</h2>
+
+            <p>
+                La tabulación mostró interés en videos y videoconferencias.
+                Aquí se conservan los accesos a esos recursos.
+            </p>
+
+            <a
+                class="boton"
+                href="videos.html"
+                target="contenido"
+            >
+                Videos
+            </a>
+
+            <a
+                class="boton"
+                href="videoconferencia.html"
+                target="contenido"
+            >
+                Videoconferencia
+            </a>
+        </section>
+
+        <section class="recurso">
+            <h2>Bar escolar</h2>
+
+            <p>
+                El acceso al menú del bar se mantiene como recurso
+                complementario, según la tabulación.
+            </p>
+
+            <a
+                class="boton"
+                href="menu_bar.html"
+                target="contenido"
+            >
+                Ver menú del bar
+            </a>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

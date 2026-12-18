@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encabezado</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #173b63;
+            border-bottom: 4px solid #d96c2f;
+        }
+
+        header {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 12px 25px;
+        }
+
+        .logo {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+        }
+
+        .texto h1 {
+            margin: 0;
+            font-size: 30px;
+        }
+
+        .texto h2 {
+            margin: 4px 0;
+            font-size: 19px;
+            color: #d96c2f;
+        }
+
+        .texto p {
+            margin: 0;
+            color: #5d6875;
+            font-size: 14px;
+        }
+
+        .linea {
+            width: 100px;
+            height: 5px;
+            margin-top: 8px;
+            background: #2d7a55;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                padding: 8px 12px;
+            }
+
+            .logo {
+                width: 70px;
+                height: 70px;
+            }
+
+            .texto h1 {
+                font-size: 21px;
+            }
+
+            .texto h2 {
+                font-size: 15px;
+            }
+
+            .texto p {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="logo_provincia_bolivar.png" alt="Logo de la institucion">
+
+        <div class="texto">
+            <h1>UNIDAD EDUCATIVA FISCAL</h1>
+            <h2>PROVINCIA DE BOLÍVAR</h2>
+            <p>Información académica, institucional y estudiantil</p>
+            <div class="linea"></div>
+        </div>
+    </header>
+</body>
+</html>

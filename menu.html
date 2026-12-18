@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Menú principal</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif;background:#12345a;color:#fff}
+nav{background:#12345a;padding:12px;min-height:100vh}.titulo{text-align:center;font-size:13px;font-weight:800;letter-spacing:1px;padding:4px 8px 12px;border-bottom:1px solid #6f87a2;margin-bottom:8px;color:#fff}
+.links{display:flex;flex-direction:column;gap:5px}a{display:block;padding:11px 12px;border-radius:8px;color:#fff!important;background:#1b4775;text-decoration:none;font-size:14px;font-weight:700;line-height:1.25;border:1px solid #45678b;transition:background .2s}
+a:hover,a:focus,.activo{background:#b9652c;color:#fff!important;border-color:#e3a16f;outline:2px solid #f6d5bd;outline-offset:1px}
+.pie{margin-top:15px;padding-top:12px;border-top:1px solid #6f87a2;text-align:center;color:#fff;font-size:11px;line-height:1.5}
+@media(max-width:700px){nav{min-height:0;padding:8px;background:#12345a}.titulo,.pie{display:none}.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}a{text-align:center;padding:9px 5px;font-size:11px;min-height:38px;display:flex;align-items:center;justify-content:center}}
+@media(max-width:390px){.links{grid-template-columns:repeat(2,minmax(0,1fr))}a{font-size:12px}}
+</style></head><body><nav><div class="titulo">MENÚ PRINCIPAL</div><div class="links">
+<a class="activo" href="segundo_bachillerato.html" target="contenido">Inicio</a>
+<a href="general.html" target="contenido">Información general</a>
+<a href="academica.html" target="contenido">Académica</a>
+<a href="noticias.html" target="contenido">Noticias y novedades</a>
+<a href="eventos.html" target="contenido">Eventos y recursos</a>
+<a href="resenas_canciones.html" target="contenido">Reseñas de canciones</a>
+<a href="galeria_actividades.html" target="contenido">Fotos de actividades</a>
+<a href="cartas.html" target="contenido">Cartas navideñas</a>
+<a href="videos.html" target="contenido">Videos</a>
+</div><div class="pie">Provincia de Bolívar<br>Comunidad educativa</div></nav></body></html>

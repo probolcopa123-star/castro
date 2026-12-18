@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Información general</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #394654;
+        }
+
+        header {
+            padding: 20px 25px;
+            background: #173b63;
+            color: #fff;
+            border-left: 6px solid #d96c2f;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 6px 0 0;
+        }
+
+        main {
+            padding: 22px;
+        }
+
+        .bloque {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 9px;
+            border-left: 4px solid #2d7a55;
+        }
+
+        .bloque h2 {
+            margin: 0 0 8px;
+            color: #173b63;
+        }
+
+        .bloque p {
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .datos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 10px 15px;
+            background: #173b63;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background: #d96c2f;
+        }
+
+        .foto {
+            width: 100%;
+            max-height: 280px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+
+        @media (max-width: 700px) {
+            .datos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <h1>Información general</h1>
+        <p>Conoce más sobre nuestra institución.</p>
+    </header>
+
+
+    <main>
+
+
+        <section class="bloque">
+            <h2>Sobre la institución</h2>
+
+            <p>
+                La Unidad Educativa Fiscal Provincia de Bolívar forma parte
+                de la comunidad educativa de Guayaquil. En este espacio se
+                presenta información institucional, histórica y de interés
+                para estudiantes, docentes, representantes y visitantes.
+            </p>
+
+            <a
+                class="boton"
+                href="Provincia_de_Bolivar.html"
+                target="contenido"
+            >
+                Más información sobre la institución
+            </a>
+        </section>
+
+
+
+        <section class="datos">
+
+            <article class="bloque">
+                <h2>Comunidad educativa</h2>
+
+                <p>
+                    Está formada por estudiantes, docentes, representantes
+                    y personal de la institución.
+                </p>
+            </article>
+
+
+            <article class="bloque">
+                <h2>Valores</h2>
+
+                <p>
+                    Se promueven respeto, responsabilidad, compañerismo
+                    y esfuerzo en la formación.
+                </p>
+            </article>
+
+        </section>
+
+
+        <section class="bloque">
+            <h2>Ubicación y referencia</h2>
+
+            <p>
+                La institución está ubicada en Guayaquil, Guayas.
+                Código AMIE: 09H01372.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
